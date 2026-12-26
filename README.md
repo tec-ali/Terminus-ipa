@@ -1,41 +1,78 @@
-# Terminus
+<div align="center">
 
-Terminus is an iOS security research project that investigates kernel memory access through the Apple Neural Engine. The repository includes a main Xcode project and a separate demo. The app displays the device identifier, iOS build, and the result of each test stage.
+# Terminus (kRW)
 
-> **Research use only.** Kernel-level experiments can destabilize a device or cause data loss. Limit testing to dedicated devices you own or have explicit permission to assess. Keep personal data off test devices.
+### Compiled from source by tec-ali
 
-## Repository overview
+<img src="https://i.ibb.co/XrwgKf46/Whats-App-Image-2026-12-26-at-14-01-43.jpg" width="300" alt="Terminus Preview">
 
-| Path | Purpose |
-| --- | --- |
-| [Terminus.xcodeproj](Terminus.xcodeproj) | Main Xcode project |
-| [demo/Demo.xcodeproj](demo/Demo.xcodeproj) | Separate demonstration project |
-| [LICENSE.txt](LICENSE.txt) | License terms and attribution |
+**Apple Neural Engine Security Research**
 
-The source includes Objective-C, C, C++, and Swift. The source archive contains no prebuilt iPhone app or IPA.
+[iOS](https://developer.apple.com/ios/) •
+[Source Code](https://github.com/Revealer-team/Terminus)
 
-## Reading a test result
+</div>
 
-Opening the app confirms that the interface launched. Kernel access is a separate result. Check the last completed stage before drawing conclusions from a log.
+---
 
-### Example of an unsupported target
+## Overview
 
-| Field | Observed value |
-| --- | --- |
-| Device identifier | `iPhone16,1` |
-| iOS build | `24A446` |
-| Stage | 1 of 2 — Initialize |
-| Status | `KRW_API FAIL status=-4` |
-| Message | `unsupported exact target` |
+Terminus is an Apple Neural Engine (ANE) kernel read/write
+research project for iOS, intended for developers and
+security researchers.
 
-In this session, Terminus rejected the device and build combination during initialization. The session ended before verification. **Kernel access remains unverified.** This result alone cannot establish whether the underlying vulnerability is present or patched.
+Includes a SpringBoard RemoteCall demonstration featuring
+an animated overlay that remains active after the demo exits.
 
-## Reporting issues
+> [!WARNING]
+> Kernel-level research can cause kernel panics,
+> boot loops or permanent data loss.
+> Only use devices you own and can restore.
 
-For a compatibility report, include the project revision if known, device identifier, exact iOS build, last completed stage, and error message. Describe what you expected and what you observed.
+## Reported Compatibility
 
-Remove session IDs, serial numbers, account details, and personal file paths before sharing logs or screenshots. Report new security findings privately through the affected vendor’s security reporting channel.
+| Category | Details |
+|----------|---------|
+| iOS | 27.0 – 27.2.1 |
+| Chipsets | A13 – A20 Pro |
+| Reported fix | iOS 27.3 Beta 1 |
+| Reported unaffected | iOS 26.x and 18.x |
 
-## License
+Compatibility depends on the exact device model and OS build.
 
-See [LICENSE.txt](LICENSE.txt) for the terms that apply to this project. Preserve the original license and attribution when sharing a modified copy.
+## Research Overview
+
+The project investigates a bounds-checking vulnerability
+in the Apple Neural Engine parser and its implications
+for kernel memory security.
+
+## Source Code
+
+Originally developed by Revealer Team.
+
+https://github.com/Revealer-team/Terminus
+
+## Credits
+
+| Developer | Contribution |
+|-----------|--------------|
+| tec-ali | Compilation |
+| 0xjohnny | ANE kernel exploit |
+| ecc521 | KASLR research |
+| forcequit | RemoteCall |
+| htrowii | ANE research |
+| weezerOSINT | Team / Zword |
+| Alfie CG | libgrabkernel2 |
+| opa334 | XPF & Dopamine |
+| wh1te4ever | darksword-kexploit-fun |
+| Siguza | libkrw |
+
+---
+
+<div align="center">
+
+**Compiled with ❤️ by tec-ali**
+
+[Website](https://tecali.de)
+
+</div>
