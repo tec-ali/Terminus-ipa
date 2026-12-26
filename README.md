@@ -2,14 +2,19 @@
 
 # Terminus (kRW)
 
-### Compiled from source by tec-ali
+### Compiled by tec-ali
 
-<img src="https://i.ibb.co/XrwgKf46/Whats-App-Image-2026-12-26-at-14-01-43.jpg" width="300" alt="Terminus Preview">
+![Platform](https://img.shields.io/badge/Platform-iOS-black?logo=apple)
+![Research](https://img.shields.io/badge/Security-Research-blue)
+![Build](https://img.shields.io/badge/Compiled_by-tec--ali-purple)
+
+<a href="https://ibb.co/FLPMykWc">
+<img src="https://i.ibb.co/XrwgKf46/Whats-App-Image-2026-12-26-at-14-01-43.jpg" width="320" alt="Terminus Preview">
+</a>
 
 **Apple Neural Engine Security Research**
 
-[iOS](https://developer.apple.com/ios/) •
-[Source Code](https://github.com/Revealer-team/Terminus)
+[Original Source](https://github.com/Revealer-team/Terminus) • [Website](https://tecali.de)
 
 </div>
 
@@ -18,47 +23,54 @@
 ## Overview
 
 Terminus is an Apple Neural Engine (ANE) kernel read/write
-research project for iOS, intended for developers and
+research project for iOS, designed for developers and
 security researchers.
 
 Includes a SpringBoard RemoteCall demonstration featuring
 an animated overlay that remains active after the demo exits.
 
 > [!WARNING]
-> Kernel-level research can cause kernel panics,
-> boot loops or permanent data loss.
-> Only use devices you own and can restore.
+> Kernel-level exploits can cause kernel panics,
+> boot loops or data loss.
+> Only use a device you own and can restore.
+> Use at your own risk.
 
 ## Reported Compatibility
 
 | Category | Details |
-|----------|---------|
+|:---------|:--------|
 | iOS | 27.0 – 27.2.1 |
-| Chipsets | A13 – A20 Pro |
+| Processors | A13 – A20 Pro |
+| Devices | iPhone 11 – iPhone Duo |
 | Reported fix | iOS 27.3 Beta 1 |
 | Reported unaffected | iOS 26.x and 18.x |
 
-Compatibility depends on the exact device model and OS build.
+> [!IMPORTANT]
+> Compatibility depends on the exact device model
+> and operating system build.
 
 ## Research Overview
 
-The project investigates a bounds-checking vulnerability
-in the Apple Neural Engine parser and its implications
+Terminus investigates a bounds-checking vulnerability
+within the Apple Neural Engine parser and its implications
 for kernel memory security.
+
+The project explores kernel memory access, system
+security mechanisms and SpringBoard interaction.
 
 ## Source Code
 
-Originally developed by Revealer Team.
+Compiled from the original source code by Revealer Team.
 
-https://github.com/Revealer-team/Terminus
+**Repository:** [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus)
 
 ## Credits
 
-| Developer | Contribution |
-|-----------|--------------|
-| tec-ali | Compilation |
+| Contributor | Contribution |
+|:------------|:-------------|
+| **tec-ali** | Compilation |
 | 0xjohnny | ANE kernel exploit |
-| ecc521 | KASLR research |
+| ecc521 | KASLR resolver |
 | forcequit | RemoteCall |
 | htrowii | ANE research |
 | weezerOSINT | Team / Zword |
@@ -71,8 +83,10 @@ https://github.com/Revealer-team/Terminus
 
 <div align="center">
 
-**Compiled with ❤️ by tec-ali**
+### Compiled by tec-ali
 
-[Website](https://tecali.de)
+[🌐 tecali.de](https://tecali.de)
+
+All credit for the original research goes to its respective authors.
 
 </div>
