@@ -1,5 +1,5 @@
 ## Download
-- Prebuilt IPA: https://loot-link.com/s?wJqIca6S
+click on latest ipa to get the IPA build
 
 Compiled from source: https://github.com/Revealer-team/Terminus
 
